@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIL5 Search - Learn Anything in 5 Minutes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>EIL5 Search</h1>
+            </div>
+            <p class="tagline">Learn anything in under 5 minutes</p>
+        </header>
+
+        <main class="main-content">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="What do you want to learn?"
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-button">
+                        <i class="fas fa-rocket"></i>
+                        Search
+                    </button>
+                </div>
+                
+                <div class="search-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="filterDuration" checked>
+                        <span class="checkmark"></span>
+                        Only videos under 5 minutes
+                    </label>
+                </div>
+            </div>
+
+            <div class="value-props">
+                <div class="value-prop" data-demo="quick">
+                    <i class="fas fa-clock"></i>
+                    <h3>Quick Learning</h3>
+                    <p>Get the gist in under 5 minutes</p>
+                    <span class="demo-text">Click to see how it works!</span>
+                </div>
+                <div class="value-prop" data-demo="simple">
+                    <i class="fas fa-child"></i>
+                    <h3>Simple Explanations</h3>
+                    <p>Complex topics made easy to understand</p>
+                    <span class="demo-text">Click to see how it works!</span>
+                </div>
+                <div class="value-prop" data-demo="curated">
+                    <i class="fas fa-youtube"></i>
+                    <h3>Curated Results</h3>
+                    <p>Best "explain like I am five years old" videos</p>
+                    <span class="demo-text">Click to see how it works!</span>
+                </div>
+            </div>
+
+            <div class="examples">
+                <h3>Try searching for:</h3>
+                <div class="example-tags">
+                    <span class="example-tag" data-query="quantum physics">quantum physics</span>
+                    <span class="example-tag" data-query="blockchain">blockchain</span>
+                    <span class="example-tag" data-query="machine learning">machine learning</span>
+                    <span class="example-tag" data-query="climate change">climate change</span>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Powered by YouTube • Made for curious minds</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
